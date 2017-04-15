@@ -2,7 +2,7 @@
 
 ## General info + Triggers:
 
-[[images/General + Triggers.png]]
+[[images/General.png]]
 
 ## Graphs
 
